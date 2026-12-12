@@ -28,7 +28,7 @@ There are no accounts, no tracking and no server. Settings and the results of th
 
 ## Content and credits
 
-All questions and clues were written in Hebrew, with English versions of the trivia and crossword, and checked against open sources: OpenStax Anatomy and Physiology and OpenStax Microbiology (CC BY 4.0), MedlinePlus, the National Cancer Institute and the CDC. Content adapted from OpenStax Anatomy and Physiology and OpenStax Microbiology, licensed under CC BY 4.0. Fonts: Rubik and Secular One (SIL Open Font License).
+All questions and clues were written in Hebrew, with English versions of the trivia and crossword, and fact-checked against these sources: OpenStax Anatomy and Physiology and OpenStax Microbiology (CC BY-NC-SA 4.0), MedlinePlus, the National Cancer Institute and the CDC. No text was copied or adapted from them. Fonts: Rubik and Secular One (SIL Open Font License).
 
 ## Copyright
 
